@@ -21,4 +21,4 @@ Este repositorio guarda los datos organizados de nuestro muestreo de líquenes. 
 | `Cobertura_proporcion` | Proporción de cobertura registrada (0 a 1). |
 
 ## Cómo citar o usar estos datos
-Si utilizas esta base de datos, por favor cita este repositorio indicando el enlace y el año de consulta.
+Si utilizas esta base de datos, por favor cita este repositorio indicando el enlace y el año de consulta. 
