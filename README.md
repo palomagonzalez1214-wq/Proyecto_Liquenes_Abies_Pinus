@@ -1,11 +1,14 @@
 # Proyecto_Liquenes_Abies_Pinus
 
 ## Descripción del proyecto
-Este repositorio contiene los datos organizados y el diccionario de variables del muestreo de líquenes epífitos según su forma de crecimiento (**costroso**, **folioso** y **fruticuloso**), evaluando el efecto del hospedero (*Abies* vs. *Pinus*) y la orientación en el tronco (**Norte** vs. **Sur**).
+Este repositorio guarda los datos organizados de nuestro muestreo de líquenes. Aquí se compara cómo cambian su frecuencia y cobertura dependiendo del tipo de árbol (*Abies* o *Pinus*) y de la orientación del tronco (cara Norte o cara Sur), dividiéndolos en tres formas de crecimiento: **costroso**, **folioso** y **fruticuloso**.
 
-## Estructura del repositorio
-* `data/raw/`: Archivo Excel original (`Liquenes_datos_organizados.xlsx`).
-* `data/processed/`: Archivos en formato `.csv` listos para análisis estadístico (`liquenes_datos_largos.csv`) y el diccionario de variables (`diccionario_datos.csv`).
+## Archivos del proyecto
+
+* **`Liquenes_datos_organizados.xlsx`**: El archivo original con toda la información dividida en tres pestañas (`Datos`, `Datos_largos` y `Diccionario`).
+* **`liquenes_datos_anchos.csv`**: La primera pestaña (`Datos`) del archivo original, con las tablas separadas por bosque y orientación del tronco más los totales generales.
+* **`liquenes_datos_largos.csv`**: La tabla principal limpia y lista para trabajar o hacer gráficas (120 registros).
+* **`diccionario_datos.csv`**: La guía rápida con el significado de cada columna y cómo se tomaron los datos.
 
 ## Variables principales (`liquenes_datos_largos.csv`)
 | Variable | Descripción |
@@ -13,8 +16,8 @@ Este repositorio contiene los datos organizados y el diccionario de variables de
 | `Equipo` | Equipo de muestreo que registró el dato. |
 | `Hospedero` | Género del árbol hospedero (`Abies` o `Pinus`). |
 | `Orientacion` | Exposición de la cara del tronco (`Norte` o `Sur`). |
-| `Forma_crecimiento` | Biotipos de líquenes: `Costroso`, `Folioso`, `Fruticuloso`. |
-| `Frecuencia` | Número de registros/presencias observadas. |
+| `Forma_crecimiento` | `Costroso`, `Folioso`, `Fruticuloso`. |
+| `Frecuencia` | Número de registros observados. |
 | `Cobertura_proporcion` | Proporción de cobertura registrada (0 a 1). |
 
 ## Cómo citar o usar estos datos
