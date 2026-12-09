@@ -20,5 +20,21 @@ Este repositorio guarda los datos organizados de nuestro muestreo de líquenes. 
 | `Frecuencia` | Número de registros observados. |
 | `Cobertura_proporcion` | Proporción de cobertura registrada (0 a 1). |
 
+## Parte Estadística: Análisis de Líquenes Epífitos
+
+Este apartado contiene los scripts en Python para procesar y evaluar estadísticamente la cobertura y frecuencia de líquenes epífitos según la especie de árbol (*Abies* y *Pinus*), la orientación (**Norte** vs. **Sur**) y su forma de crecimiento (**costroso**, **folioso** y **fruticuloso**).
+
+## Archivos
+
+* **`graficas_proyecto_liquenes.ipynb`**: Limpia la base de datos, calcula estadísticas descriptivas (promedios, medianas, cuartiles) y genera los gráficos comparativos entre grupos.
+* **`Analsis_estadistico_proeycto_liquenes.ipynb`**: Ejecuta las pruebas de hipótesis no paramétricas (Wilcoxon y Friedman) con corrección de Holm para determinar diferencias significativas.
+
+## Requisitos
+
+Para ejecutar los cuadernos necesitas **Python 3** y las siguientes librerías:
+
+```bash
+pip install pandas numpy scipy matplotlib seaborn
+
 ## Cómo citar o usar estos datos
 Si utilizas esta base de datos, por favor cita este repositorio indicando el enlace y el año de consulta. 
