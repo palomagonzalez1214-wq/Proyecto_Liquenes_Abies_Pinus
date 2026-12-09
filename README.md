@@ -36,6 +36,7 @@ Para ejecutar los cuadernos necesitas **Python 3** y las siguientes librerías:
 ```bash
 pip install pandas numpy scipy matplotlib seaborn
 
-## Cómo citar o usar estos datos
+
+## Como citar o usar estos datos
 
 Si utilizas esta base de datos, por favor cita este repositorio indicando el enlace y el año de consulta. 
